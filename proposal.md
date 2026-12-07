@@ -1,46 +1,21 @@
-# 4thspace: Neighbourhood Craft, Sibling-Safe 3rd Space & Hawker-Credit Loop
+# 4thspace: Turning Youth Interests into Community Leadership
 
-**Track:** Community Service (Youth Impact Hack 2026)
-**Target:** Disadvantaged SG heartland youths (`15 to 35`, MCCY definition; starting with `15 to 24` in Yishun, Sengkang, Jurong) who do not proactively seek help, distrust "volunteering" pitches, have little/no cash, and often look after younger siblings.
+**Track:** Community Service, Youth Impact Hack 2026  
+**Target Group:** Heartland youths aged 15 to 25 in Singapore who lack access to hobby equipment and skip traditional volunteering portals.
 
-## 1. Core Thesis: Flip the Order of Operations
-Traditional youth programs pitch **"come volunteer and seek support"**. Underprivileged youths reject both because they are broke, time-poor from sibling care, and guarded against charity stigma.
+## 1. Problem & Needs
 
-**4thspace** flips the sequence:
-1. **Walk in for autonomy, gear, and sibling relief (Zero-Barrier 3rd Space):** Embedded inside existing off-peak CC corners, RN void-deck units, or SG Youth Plan Third Spaces. No intake forms, no deficit casework vibe, and younger siblings (`7 to 14`) have a supervised homework/game corner right next door.
-2. **Stay for interest-led micro-quests (Balance of Structure & Freedom):** Instead of forced workshops or aimless hanging out (which UK Million Hours Fund 2026 data links to lower skill gains), adult facilitators run `45 to 60` min interest sprints (Reels/TikTok promo filming, bike/fan/phone repair, sports drills, barbering, drink pop-ups) matched to each youth.
-3. **Earn family-giftable hot hawker meals (`$5 to $8` QR vouchers, zero cash):** Community benefit is the *byproduct* of real local micro-deliverables paid for by neighbourhood hawkers, SMEs, RNs, and Town Councils.
 Disadvantaged youths in Singapore rarely join community service for 2 main reasons:
 
-## 2. How the 4 Core Mechanisms Work
 1. **Cost and lack of space at home:** In MSF's [Supporting Lower-Income Households Trends Report 2026](https://www.msf.gov.sg/media-room/article/supporting-lower-income-households-trends-report-2026), tracking 11,006 ComLink+ families as at Dec 2025, 51% have yet to reach overall stability across all 6 domains of income security, children's development and education, housing, family functioning, health, and financial resilience. Tight household budgets mean teenagers cannot afford $300 to $800 drones, cameras, drawing tablets, or DJ controllers, while crowded flats leave no room to practise.
 2. **Busy schedules and doubts about who can volunteer:** In NVPC's [National Giving Study 2025 Youth Report](https://nvpc.org.sg/research/ngs-2025-youth-report/) surveying 1,721 Singapore youths aged 15 to 34, only 20% volunteered. Across the broader [National Giving Study 2025](https://nvpc.org.sg/wp-content/uploads/2026/03/National-Giving-Study-2025-NVPC.pdf) covering 3,699 respondents, work, childcare, caregiving duties, and the belief that volunteering requires spare money or existing skills are linked to lower participation.
 
-### A. Sibling-as-Asset (Solving Caregiving + Broke Constraints)
-* **Sibling-Safe Drop-In:** Rotating RN/parent volunteers or near-peer buddies staff an adjacent homework, Lego, and board-game zone so `15 to 21` year-old carers do not have to choose between babysitting and showing up.
-* **Crew Buddy Role:** Older youths who want to convert caregiving into income/pride can run a `45`-min hobby or sports session for block kids (`7 to 14`), earning the same meal credit while building leadership confidence.
-* **Family-Giftable Meal Credits:** Youths redeem QR vouchers for `$5 to $8` hot hawker meals (full menu price, settled via PayNow) and can transfer credits directly to younger siblings or parents, relieving household food stress without handing out cash.
 Youth development research explains what keeps older youths engaged. A 2025 study of 832 U.S. adolescents with a mean age of 15.78 in [*Youth & Society*](https://journals.sagepub.com/doi/10.1177/0044118X251372197) found that structured, skill-building activities satisfy autonomy and competence much better than unstructured park hangouts. A 2020 meta-analysis of 48 youth mentoring studies with a mean age of 12.25 by [Christensen et al. in the *Journal of Youth and Adolescence*](https://doi.org/10.1007/s10964-020-01233-x) found that targeted, skill-focused mentoring produces more than 2x the overall effect size of general befriending. Disadvantaged youths stay engaged when a space helps them build real skill in something they already care about.
 
-### B. Adult-Side "Facilitator Copilot" (Zero Youth App, 1-to-1 Personalization)
-* **Youth side (`0` downloads):** Each youth gets a physical laminated QR Crew Card at the space plus optional WhatsApp/Telegram opt-in.
-* **Adult side (CC staff, Youth GO! outreach workers, RN coordinators):** Existing youth-worker software (`signalbridge`, `amal-platform`, `carelo`) uses a risk-surveillance or crisis-casework lens. **4thspace** gives the managing adult a lightweight WhatsApp/Telegram + sheet/CRM copilot where they log a 10-second note after chatting (`hobby tags`, `sibling-care window`, `comfort level`).
-* **Personal "Tap on the Shoulder":** Instead of generic volunteer blasts, the adult tool surfaces 2 tailored micro-quests per youth and sends a personal 1-tap invite (`"Uncle Tan's kopitiam at Blk 732 needs a 30s menu Reel this Thu 5pm. 45 mins, bring your brother to the corner, earns 2x $6 meal vouchers"`). Being asked specifically for *your* skill creates pride and beats passive boredom without feeling forced.
-* **Verified Proof of Work:** Completed deliverables auto-log into a simple verifiable portfolio (links/photos + hours) usable for ITE/Poly portfolios, CCA/NYAA hours, or part-time job references.
 ## 2. Existing Singapore Programmes & Gap
 
-### C. Self-Sustaining Local Economy (No Grant-Bribery Collapse)
-Pure charity-voucher programs die when grants run out. **4thspace** anchors meal credits in 3 non-grant recurring sources:
-1. **Heartland B2B & Grassroots Micro-Contracts (`70%` meal pool / `30%` space upkeep):**
-   * *Hawkers & Heartland SMEs* pay `$10 to $20` per deliverable (30s TikTok/IG promo, Google Maps + menu photo refresh, PayNow/delivery tablet onboarding, peak-hour queue/tray help).
-   * *RNs, Town Councils & CC Youth Networks* (`95` YNs already hold `$3,000` SG60 grants) route existing event/outreach budgets into youth crews for event AV/photography, ScamShield/Singpass senior clinics, and block fix-it clinics (pairing youths with retired *Repair Kopitiam* uncles).
-   * *Hawker Settlement:* Following *BAM@Woodlands* and *RedeemSG* patterns, hawkers never donate free food; they receive full `$5 to $8` menu price via PayNow, driving steady stall footfall.
-2. **Zero-Rent Co-Location + Weekend Pop-Up Cross-Subsidy:**
-   * Hosted in underused off-peak PA/RN/CC rooms or SG Youth Plan Third Spaces (startup setup via `URA-HDB Lively Places Fund` up to `$20k`, zero ongoing rent).
-   * Youth crews run a weekend pop-up drink/snack or repair bar (paid `$5` resident repair/drinks subsidize weekday sibling snacks).
-3. **1:1 CSR Meal Matching (Optional Amplifier):** Corporate CSR funds (like *Eat for Good* / *Project Belanja*) match *earned* local credits `1:1` into a family meal buffer, never unearned handouts.
-## 3. Why This Beats Existing SG Solutions & Prior Art (`gh` CLI + Exa Verified)
 | Initiative | What It Does Well | What Is Still Missing for Ages 15 to 25 |
+| --- | --- | --- |
 | [**SG Youth Plan 12 Third Spaces & *SCAPE**](https://www.youthplan.gov.sg/connected/developing-third-spaces/) | Free youth hubs across central and heartland estates including Yishun, Chai Chee, Woodlands, Marine Parade, Serangoon, Bidadari, and Dakota with studios and community builders | Each hub only has gear stored on site, with no shared pool across hubs or clear path to become a peer coach |
 | [**NLB MakeIT at Libraries**](https://www.nlb.gov.sg/main/services/MakeIT-at-Libraries) | Free heartland makerspaces for ages 15+ with 3D printers, digital cutters, robotics, and sewing machines | Built for solo tinkering inside libraries, with no path to coach younger kids or referrals from youth workers |
 | [**3Pumpkins (Tak Takut Kids Club)**](https://www.3pumpkins.co/taktakutkidsclub) | Void-deck third spaces in Boon Lay and Lengkok Bahru for ages 7 to 14, guiding older alumni aged 13+ into youth leader and assistant coach roles | Operates in 2 estates only |
@@ -48,25 +23,92 @@ Pure charity-voucher programs die when grants run out. **4thspace** anchors meal
 | [**MSF Youth GO!**](https://fycs.org/youth/youth-go/) | Street outreach and case support for at-risk youths aged 12 to 21 | Focuses on street outreach and helping youths get back on track, so youth workers still need local hobby spaces to refer them to |
 | [**Youth Corps Singapore**](https://youthcorps.nyc.gov.sg/), [**Volunteer.gov.sg**](https://www.volunteer.gov.sg/) & [**Youthbank**](https://heartware.org/) | National volunteer matching portals connecting youths to community causes | Depend on youths taking the first step to sign up for preset shifts or events |
 
-* **Youth GO! (MSF / Fei Yue / Care Corner):** Mandate stops at age `21` and leans clinical/diversion; does not relieve household food cost or turn hobbies into micro-earnings.
-* **3Pumpkins (Tak Takut Kids Club):** Proven zero-barrier void-deck model (`+52%` autonomy, `+55%` competence), but serves ages `7 to 14`. **4thspace** picks up the `15+` older siblings.
-* **Beyond Social Services / SHINE / Tasek:** Strong interest-led hooks, but grant- and social-worker-heavy (or football-bound) without a self-funding merchant/RN deliverable loop.
-* **PA Neighbourhood Kakis & Repair Kopitiam:** *Kakis* pays `$2/task` exclusively to seniors `50+`; *Repair Kopitiam* has `<5%` youth attendance. **4thspace** bridges youths with both heartland merchants and senior mentors.
-* **Post-June 2026 GitHub Prior Art:**
-  * *Why we skipped a youth app:* Youth-facing matchers (`Jrabara101/Spark-Match`, `DeeprajR/micromatch`, `fonsi-skater/fonsi-third-place-finder`) assume proactive altruism.
-  * *Why we avoided heavy SaaS:* `jennifoofoo/carelo` stalled because youth orgs lack SaaS budgets.
-  * *Patterns worth borrowing:* `ojassurana/cdc-voucher-bot` & `goingafk/eventBounty` (zero-install Telegram + one-time `/r/[token]` QR voucher redemption), `wangsiyi7/aidbridge-ucws-2026` (frontline coordinator ops desk over WhatsApp), and `itspranjalli/SUP-HACKATHON` (heartland merchant to student micro-task coordination).
 **4thspace** plugs into Singapore's existing heartland third spaces and People's Association Youth Networks as a shared hobby kit pool and peer coaching pathway.
 
-## 4. Evidence Base for the 25% Needs Rubric
-* **MSF Lower-Income Households Report (Nov 2026):** `11,006` ComLink+ families; `51%` have not achieved overall stability; `21%` of 2023 cohort lack stable employment due to barriers including **caregiving**; older youths (`17 to 21`) drop out of post-secondary progression due to caregiving and financial pressure.
-* **HDB & NUS SSR Findings:** `54,168` public rental households (`~5,300` with primary-school children); older kids take on sibling parenting while families skip meals or default to instant noodles.
-* **NVPC National Giving Study Youth Report (Oct 2026):** Only `20%` of youths (`15 to 34`) volunteered in 2025; work and caregiving block regular participation, and less-resourced youths participate significantly less.
-* **SUSS/GERI SG Young Carers Study (Nov 2026):** Young carers hide caregiving as routine duty and want peer communities rather than bureaucratic welfare forms.
+## 3. Solution: Learn, Certify, Peer Coach
 
-## 5. Minimum Viable Scope for Dec 9 Submission
 **4thspace** places donated and shared hobby kits inside existing neighbourhood third spaces, run by adult coordinators through a shared digital platform. Access to desirable gear brings youths through the door, and structured certification turns their personal skills into community teaching.
 
-Prototypes are optional in Youth Impact Hack (`Tech and non-tech solutions are accepted`). Recommended packaging:
-1. **Pitch the full `4thspace` operating loop** (Space + Sibling Corner + Interest Micro-Quests + B2B/RN-funded Hawker Meal Vouchers) clearly so non-technical domain judges immediately see the human and unit-economics story.
-2. **Optional lightweight demo (if time permits before Wed 12pm):** A 1-screen **Facilitator Copilot + Telegram/QR Meal Voucher flow** showing an adult tagging `"Ali, 17, CapCut, watches 2 siblings"`, generating a custom quest invite, and issuing a `$6` one-time QR hawker meal voucher redeemable at a mock stall.
+### The Core Loop
+
+1. **Walk in and build trust:** Bob, a 17-year-old interested in drones, drops into a neighbourhood third space and gets a physical QR Crew Card. He starts with low-risk gear on-site, and each clean, on-time return scanned by a coordinator builds his trust record.
+2. **Learn and certify:** Once Bob shows consistent care and follows safety rules, a volunteer mentor teaches him using indoor caged practice drones under 250 grams. After Bob passes a hands-on safety checkoff, the mentor certifies him inside the platform.
+3. **Peer coach younger kids:** Certification lets Bob co-lead beginner workshops for 10 to 14-year-olds under adult supervision. Each session earns Bob hot meal credits or a modest allowance funded from the host's existing workshop budget, verified [National Youth Achievement Award Service Learning](https://nyaa.org/service-learning/) hours, and eligibility to borrow or earn a starter kit.
+
+## 4. Safety, Accountability & Theft Prevention
+
+Clear roles protect younger children, place room rules under the host venue, and keep expensive gear safe.
+
+### Shared Responsibility
+
+* **Host organisation:** Sets room safety rules, age limits, room headcount caps, and child protection policies using its existing venue rules.
+* **Volunteer mentor:** Teaches hands-on skills, runs practical safety checkoffs, and stays present during junior coaching sessions.
+* **Youth participant:** Signs the safety pledge and keeps borrowing privileges active through responsible handling and on-time returns.
+
+### Equipment Risk Levels
+
+| Risk Level | Example Gear | Safety Requirement | Borrowing & Theft Control |
+| --- | --- | --- | --- |
+| **Low Risk** | Art kits, acoustic guitars, sports balls | Basic room rules | Available immediately for on-site use |
+| **Medium Risk** | Cameras, drawing tablets, DJ controllers, podcast mics | Mentor tool briefing | Unlocks after consistent clean returns on low-risk gear |
+| **High Risk** | Indoor caged drones under 250g, soldering stations, maker kits | Age limits, indoor room caps under 50 participants per [CAAS indoor UA rules](https://sso.agc.gov.sg/SL/ANA1966-S833-2019), and adult supervision | Unlocks after mentor certification; take-home loans or starter kits require sustained peer coaching |
+
+## 5. Adult-Side Platform
+
+Our software runs on the coordinator's device so youths check in with only a physical QR Crew Card. Simple rules handle safety checks, trust levels, and kit sharing, while photo checks help staff inspect returned gear quickly.
+
+### Core Tools
+
+1. **QR Crew Card Check-In & Interest Tracking:** Scans a youth's physical Crew Card via webcam to log attendance, tag hobbies, and show their current trust level.
+2. **Risk-Gated Gear Lending & Visual Return Check:** Tracks donated gear, checks if a youth is cleared for that gear before lending it out, and compares a return photo against the kit's parts checklist to flag missing items or visible damage before updating trust points.
+3. **Skill Sign-Off & Coaching Match:** Lets mentors record hands-on certifications and pair certified youths with beginner sessions for younger neighbourhood kids.
+4. **Transit-Aware Hub Rotation & Impact Ledger:** Combines unmet hobby requests with public-transit travel times between nearby heartland spaces to suggest where idle kits should rotate next, while turning logged coaching hours into verified NYAA portfolios and simple reports for donors showing how often their gear is used.
+
+### Stack & APIs
+
+* **Next.js**
+* **Google Gemini API:** Inspects gear return photos against a parts checklist. `GEMINI_API_KEY`
+* **SLA OneMap API:** Geocodes HDB hubs, renders map tiles, and computes public-transit travel times. `ONEMAP_API_TOKEN`
+* **Browser MediaDevices API:** Captures live webcam video for QR scanning and return photos.
+* **Vercel**
+
+## 6. Singapore Ecosystem, Sustainability & Pilot Rollout
+
+### Spaces, Funding & How It Pays for Itself
+
+* **Rent-free spaces:** Co-locates inside MCCY and NYC's [12 SG Youth Plan third spaces](https://www.youthplan.gov.sg/connected/developing-third-spaces/) and [95 PA Youth Network Community Clubs](https://www.pa.gov.sg/our-programmes/youth/).
+* **Seed funding:** Covers initial kit purchases and launch costs through MCCY and NYC's [$20 million SG Youth Plan fund](https://www.youthplan.gov.sg/contribute/youth-led-projects/) supporting 3,000 youth-led projects over 5 years, alongside [NYC Young ChangeMakers grants](https://www.nyc.gov.sg/programmes-grants/grants/young-changemakers/) of $3,000 to $5,000.
+* **How workshops pay for themselves:** Community Clubs and youth hubs routinely pay commercial vendors $60 to $120 per hour to run school-holiday youth workshops. Letting certified 4thspace peer coaches run beginner workshops for $15 to $25 per session in meal credits or allowances costs hosts much less than commercial vendors, while helping youths who need money right away.
+* **Equipment & maintenance pipeline:** Sources hobby gear from polytechnic and university interest-club upgrade cycles and funds consumables, repairs, and specialised kits through corporate cash sponsorships routed via an approved Institution of a Public Character partner. Under Singapore's [Budget 2026 IRAS rules](https://www.iras.gov.sg/taxes/corporate-income-tax/income-deductions-for-companies/business-expenses/tax-treatment-of-business-expenses-(a-f)), approved cash donations to IPCs qualify for a 250% tax deduction through 31 Dec 2029. For laptop kits, 4thspace mirrors [Engineering Good's refurbishment network](https://www.engineeringgood.org/news/10000-refurbished-laptops-distributed/) of 10,000+ laptops across 200+ social service agencies.
+* **Mentor pipeline:** Recruits technical mentors from polytechnic and university interest clubs, retired craftsmen, and corporate skill volunteers, while mapping youths' coaching hours directly to [NYAA Service Learning](https://nyaa.org/service-learning/) milestones of 20 hours for Bronze, 40 hours for Silver, and 60 hours for Gold.
+
+### 12-Week Pilot Plan & Success Metrics
+
+Launch at 1 heartland SG Youth Plan hub paired with 1 nearby PA Youth Network such as The Chop Community in Yishun and Nee Soon Central, starting with 20 youths, 5 modular kits, and 4 rotating volunteer mentors:
+
+| Metric | 12-Week Pilot Target | Why It Matters |
+| --- | --- | --- |
+| 4-week youth return rate | 60% or higher | Proves hobby access holds attention past the first drop-in |
+| Learner-to-peer-coach conversion | 30% or higher, or at least 6 certified youths | Shows youths are moving from learners to community coaches |
+| Kit loss or unrepairable damage | Below 5% of checkouts | Shows trust levels and return checks protect donated gear |
+| Workshop cost vs commercial vendor | 50%+ cost reduction per session | Shows hosts save money every session, keeping the programme running |
+
+### Key Risks & Mitigations
+
+* **Niche gear missing nearby:** When a youth's nearest room lacks a specific kit, having to travel across town makes them lose interest. The hub rotation view tracks unmet hobby requests across nearby neighbourhoods so coordinators rotate modular kits where the most youths are asking for them.
+* **Hardest first step into the room:** Youths managing heavy caregiving duties or mental health struggles rarely walk into a new space alone. 4thspace partners with [MSF Youth GO!](https://fycs.org/youth/youth-go/) outreach workers and school counsellors to introduce hesitant youths on day 1, after which peer belonging and gear mastery sustain attendance.
+
+## 7. References
+
+1. Ministry of Social and Family Development (2026), [*Supporting Lower-Income Households Trends Report 2026*](https://www.msf.gov.sg/media-room/article/supporting-lower-income-households-trends-report-2026).
+2. National Volunteer & Philanthropy Centre (2026), [*National Giving Study 2025 Youth Report*](https://nvpc.org.sg/research/ngs-2025-youth-report/) and [*National Giving Study 2025*](https://nvpc.org.sg/wp-content/uploads/2026/03/National-Giving-Study-2025-NVPC.pdf).
+3. *Youth & Society* (2025), [*Need Satisfaction in Structured and Unstructured Out-of-School-Time: A Positive Youth Development Approach*](https://journals.sagepub.com/doi/10.1177/0044118X251372197).
+4. Christensen, K. M. et al. (2020), [*Non-Specific versus Targeted Approaches to Youth Mentoring: A Follow-up Meta-analysis*](https://doi.org/10.1007/s10964-020-01233-x), *Journal of Youth and Adolescence*, 49:959-972.
+5. Ministry of Culture, Community and Youth & National Youth Council (2026), [*SG Youth Plan: Developing Third Spaces*](https://www.youthplan.gov.sg/connected/developing-third-spaces/) and [*Turn Ideas into Action*](https://www.youthplan.gov.sg/contribute/youth-led-projects/).
+6. National Youth Council (2026), [*Young ChangeMakers Grant*](https://www.nyc.gov.sg/programmes-grants/grants/young-changemakers/).
+7. National Youth Achievement Award Council Singapore, [*NYAA Service Learning Requirements*](https://nyaa.org/service-learning/).
+8. National Library Board, [*MakeIT at Libraries*](https://www.nlb.gov.sg/main/services/MakeIT-at-Libraries).
+9. 3Pumpkins, [*Tak Takut Kids Club*](https://www.3pumpkins.co/taktakutkidsclub); Impart SG, [*Programmes & Services*](https://www.impart.sg/services/); SHINE Children and Youth Services, [*Clubhouse Collective*](https://www.shine.org.sg/community-social-work-services); Fei Yue Community Services, [*MSF Youth GO!*](https://fycs.org/youth/youth-go/).
+10. Civil Aviation Authority of Singapore, [*Air Navigation (101 - Unmanned Aircraft Operations) Regulations 2019*](https://sso.agc.gov.sg/SL/ANA1966-S833-2019) and [*UA Registration*](https://www.caas.gov.sg/unmanned-aircraft/registration-deregistration/).
+11. Inland Revenue Authority of Singapore (2026), [*Tax Treatment of Approved Donations*](https://www.iras.gov.sg/taxes/corporate-income-tax/income-deductions-for-companies/business-expenses/tax-treatment-of-business-expenses-(a-f)).
+12. Engineering Good (2025), [*10,000 Refurbished Laptops Distributed*](https://www.engineeringgood.org/news/10000-refurbished-laptops-distributed/).
