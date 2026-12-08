@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "vox": {
+      "source": "melvynx/video-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/vox/SKILL.md",
+      "computedHash": "b550f3f5816dcc559ce729368c5516d857528a0749b54e1ed8e61862a8a6136a"
+    }
+  }
+}

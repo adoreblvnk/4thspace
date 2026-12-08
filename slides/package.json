@@ -1,0 +1,19 @@
+{
+  "name": "4thspace-slides",
+  "private": true,
+  "scripts": {
+    "dev": "slidev",
+    "build": "slidev build",
+    "export": "slidev export",
+    "lint": "tahta-lint slides.md"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.0.0",
+    "echarts": "^5.6.0",
+    "slidev-theme-tahta": "^0.13.4",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.65.2"
+  }
+}

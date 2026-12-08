@@ -1,0 +1,517 @@
+/* Tahta Muse visual precedence (stone ground, cream surfaces, Fraunces serif,
+   earthy olive/rust/ochre/slate accents, zero card borders, zero pills, zero footers).
+   Smooth documentary motion: slow camera push-in, subtle grain, directional slide
+   transitions, varied smooth v-click entrances, and warm monochrome photography. */
+
+:root,
+:root[data-variant='muse'] {
+  --surface-border: none !important;
+  --surface-shadow: none !important;
+  --card-tick: 0 !important;
+  --radius: 12px !important;
+  --card-radius: 12px;
+}
+
+.foot {
+  display: none !important;
+}
+
+.kicker::before,
+.kicker::after,
+.col-rule,
+.panel::before,
+.card::before,
+.accent-bar {
+  display: none !important;
+}
+
+.panel,
+.card,
+.vs-side,
+.stat-card,
+.feature-card,
+.step-card,
+.callout,
+.embed,
+.terminal,
+.tahta-figure img {
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: var(--card-radius) !important;
+}
+
+.callout {
+  border-left: none !important;
+}
+
+.badge,
+.tags .tag,
+.vs-div,
+.meter-track,
+.meter-fill {
+  border-radius: 4px !important;
+  border: none !important;
+}
+
+/* ===== SMOOTH DOCUMENTARY CAMERA PUSH-IN & GRAIN ===== */
+
+@keyframes slow-camera-push {
+  0%   { transform: scale(1); }
+  100% { transform: scale(1.055); }
+}
+
+@keyframes subtle-photo-push {
+  0%   { transform: scale(1); }
+  100% { transform: scale(1.045); }
+}
+
+.slidev-layout .ghost {
+  transform-origin: center center;
+  animation: slow-camera-push 14s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.slidev-layout::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  opacity: 0.04;
+  background-image: radial-gradient(rgba(32, 25, 15, 0.45) 0.65px, transparent 0.65px);
+  background-size: 6px 6px;
+}
+
+/* ===== WARM MONOCHROME MUSE PHOTOGRAPHY (borderless, blended into stone palette) ===== */
+
+.muse-photo {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  border: none !important;
+  border-radius: 0;
+  filter: grayscale(0.58) sepia(0.24) contrast(0.96) brightness(0.98);
+  animation: subtle-photo-push 14s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.muse-photo-wrap {
+  overflow: hidden;
+  border-radius: var(--card-radius);
+  border: none !important;
+  background: transparent;
+}
+
+/* Slide 1 full-height right-justified cover photo softly masked into Muse stone ground */
+.hero-cover-backdrop {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 68%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.5) 18%, #000 45%, #000 100%);
+  mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.5) 18%, #000 45%, #000 100%);
+}
+
+.hero-cover-backdrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  opacity: 0.78;
+  filter: grayscale(0.54) sepia(0.24) contrast(0.96) brightness(0.97);
+  animation: subtle-photo-push 16s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Slide 10 compact centered editorial photo above closing title */
+.end-photo-wrap {
+  width: 430px;
+  height: 155px;
+  margin: 0 auto 1.35rem;
+  overflow: hidden;
+  border-radius: var(--card-radius);
+  background: transparent;
+}
+
+.end-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
+/* ===== VARIED SMOOTH ENTRANCE ANIMATIONS ===== */
+
+.slidev-vclick-target {
+  transition: opacity 420ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 420ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.slidev-vclick-hidden {
+  opacity: 0 !important;
+  transform: translateY(18px) !important;
+  pointer-events: none;
+}
+
+.anim-scale.slidev-vclick-hidden {
+  transform: scale(0.93) translateY(8px) !important;
+}
+
+.anim-from-left.slidev-vclick-hidden {
+  transform: translateX(-28px) !important;
+}
+
+.anim-from-right.slidev-vclick-hidden {
+  transform: translateX(28px) !important;
+}
+
+.anim-drop.slidev-vclick-hidden {
+  transform: translateY(-20px) !important;
+}
+
+/* Smooth brush-sweep yellow highlight & olive underline */
+.hl-sweep {
+  background-image: linear-gradient(120deg, rgba(235, 206, 112, 0.66) 0%, rgba(235, 206, 112, 0.66) 100%);
+  background-repeat: no-repeat;
+  background-position: 0 88%;
+  background-size: 0% 46%;
+  padding: 0 0.14em;
+  transition: background-size 540ms cubic-bezier(0.16, 1, 0.3, 1) 180ms;
+}
+
+.ul-sweep {
+  background-image: linear-gradient(120deg, var(--accent) 0%, var(--accent) 100%);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 2.5px;
+  padding-bottom: 2px;
+  transition: background-size 540ms cubic-bezier(0.16, 1, 0.3, 1) 180ms;
+}
+
+.slidev-vclick-target:not(.slidev-vclick-hidden) .hl-sweep {
+  background-size: 100% 46%;
+}
+
+.slidev-vclick-target:not(.slidev-vclick-hidden) .ul-sweep {
+  background-size: 100% 2.5px;
+}
+
+.hl-warm {
+  background: rgba(235, 206, 112, 0.56);
+  padding: 0.02em 0.22em;
+  border-radius: 2px;
+}
+
+.c-olive { color: var(--cat-1); font-weight: 700; }
+.c-rust  { color: var(--cat-2); font-weight: 700; }
+.c-ochre { color: var(--cat-3); font-weight: 700; }
+.c-slate { color: var(--cat-5); font-weight: 700; }
+
+@keyframes smooth-meter-grow {
+  0%   { transform: scaleX(0); }
+  100% { transform: scaleX(1); }
+}
+.slidev-vclick-target:not(.slidev-vclick-hidden) .meter-fill {
+  transform-origin: left center;
+  animation: smooth-meter-grow 620ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slidev-layout .ghost,
+  .muse-photo,
+  .hero-cover-backdrop img,
+  .meter-fill {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ===== LAYOUT ALIGNMENT & EQUAL-HEIGHT GRIDS ===== */
+
+.slidev-layout.l-lead h1,
+.slidev-layout.l-cover h1 {
+  font-size: 3.4rem !important;
+  line-height: 1.06 !important;
+}
+
+.slidev-layout.l-lead .l-lead-inner,
+.slidev-layout.l-lead .fit,
+.slidev-layout.l-lead .fit > *,
+.slidev-layout.l-lead .lead-body {
+  position: static !important;
+  transform: none !important;
+  animation: none !important;
+  will-change: auto !important;
+  max-width: 100% !important;
+}
+
+.slidev-layout.l-lead h1,
+.slidev-layout.l-lead .fs-lead {
+  position: relative;
+  z-index: 2;
+  width: fit-content;
+}
+
+.slidev-layout.l-lead .fs-lead {
+  background: var(--ink);
+  padding: 1rem 1.35rem;
+  margin-left: -1.35rem;
+  border-radius: var(--card-radius);
+  max-width: 44ch !important;
+}
+
+.slidev-layout.l-topic h2 {
+  margin-bottom: 1.4rem !important;
+}
+
+.slidev-layout.l-topic .l-body,
+.slidev-layout.l-topic .fit {
+  justify-content: flex-start !important;
+}
+
+.slidev-layout.l-topic .l-body {
+  padding-top: 0.35rem !important;
+}
+
+/* Slide 3 custom visual impact split (giant 2x + photo left, compact icon cards right) */
+.impact-split {
+  display: grid;
+  grid-template-columns: 0.88fr 1.12fr;
+  gap: 2.2rem;
+  align-items: stretch;
+  width: 100%;
+}
+
+.impact-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.impact-hero {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9rem;
+}
+
+.impact-num {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 6.4rem;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+}
+
+.impact-kicker {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1.22;
+  color: var(--fg);
+}
+
+.impact-photo-wrap {
+  height: 215px;
+}
+
+.impact-photo-wrap img {
+  height: 100%;
+  object-position: center 25%;
+}
+
+.impact-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* Slide 5 Diagram: span note cleanly centered across full slide width */
+.slidev-layout p.diagram-note {
+  max-width: 100% !important;
+  width: 100% !important;
+  text-align: center !important;
+  margin: 1.25rem auto 0 !important;
+  font-size: 1.02rem !important;
+}
+
+/* Slides 8 & 9 Two-Cols: force identical top & bottom height across left and right columns */
+.two-cols {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 1.5rem !important;
+  align-items: stretch !important;
+  width: 100% !important;
+}
+
+.two-cols > .col {
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 100% !important;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem;
+  align-items: stretch;
+}
+
+.grid-2x2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.p-card {
+  background: var(--surface-bg);
+  border-radius: var(--card-radius);
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  height: 100%;
+}
+
+.p-card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.p-card-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.22rem;
+  line-height: 1.2;
+  color: var(--fg);
+}
+
+.p-card-title.olive { color: var(--cat-1); }
+.p-card-title.rust  { color: var(--cat-2); }
+.p-card-title.ochre { color: var(--cat-3); }
+.p-card-title.slate { color: var(--cat-5); }
+
+.p-card-sub {
+  font-size: 0.96rem;
+  line-height: 1.45;
+  color: var(--fg-dim);
+}
+
+.p-card-list {
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.p-card-list li {
+  font-size: 0.96rem;
+  line-height: 1.45;
+  color: var(--fg);
+  padding-left: 0 !important;
+  margin: 0 !important;
+}
+
+.p-card-list li::before {
+  display: none !important;
+}
+
+.p-strip {
+  margin-top: 1.2rem;
+  background: var(--surface-bg);
+  border-radius: var(--card-radius);
+  padding: 0.95rem 1.35rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--fg);
+}
+
+.p-strip.compact {
+  margin-top: 0;
+}
+
+.stack-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  flex: 1;
+  height: 100%;
+}
+
+.stack-col > .p-card {
+  flex: 1;
+  justify-content: center;
+}
+
+.meter-stack {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.4rem;
+  background: var(--surface-bg);
+  border-radius: var(--card-radius);
+  padding: 2rem 1.75rem;
+  flex: 1;
+  height: 100%;
+}
+
+.chart-panel {
+  background: var(--surface-bg);
+  border-radius: var(--card-radius);
+  padding: 1.25rem 1.35rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+  height: 100%;
+}
+
+.diagram-stage .excalidraw-svg {
+  display: block;
+  width: 94%;
+  max-height: 360px;
+  object-fit: contain;
+  border: none !important;
+}
+
+.chart-caption {
+  font-size: 0.92rem;
+  color: var(--fg-dim);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.apa-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.68rem;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--fg);
+}
+
+.apa-item {
+  padding-left: 1.6rem;
+  text-indent: -1.6rem;
+  max-width: 100% !important;
+  margin: 0 !important;
+}
+
+@media print {
+  .slidev-layout::after {
+    display: none !important;
+  }
+}

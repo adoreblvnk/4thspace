@@ -1,0 +1,6 @@
+node_modules/
+slides/dist/
+slides/.slidev/
+.DS_Store
+.firecrawl/
+*.log
