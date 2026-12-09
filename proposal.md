@@ -1,7 +1,15 @@
 # 4thspace: Turning Youth Interests into Community Leadership
 
-**Track:** Community Service, Youth Impact Hack 2026  
+**Track:** Community Service, Youth Impact Hack 2026\
 **Target Group:** Heartland youths aged 15 to 25 in Singapore who lack access to hobby equipment and skip traditional volunteering portals.
+
+## Brief
+
+4thspace is an extension of Singapore's third spaces that turns heartland youth interests into community leadership.
+
+Disadvantaged youths aged 15 to 25 in Singapore rarely join traditional volunteering because tight household budgets and crowded flats prevent them from buying or practising with $300 to $800 hobby equipment, while work, caregiving duties, and the belief that volunteering requires spare money or existing skills keep them from signing up on generic portals.
+
+4thspace plugs into existing heartland hubs, including Singapore's 12 SG Youth Plan third spaces and 95 PA Youth Network Community Clubs, with a shared hobby equipment pool, practical meal and transport support, and a structured Learn, Certify, Peer Coach pathway. Youths start with interests they already care about, build trust through clean equipment returns or verified sessions, earn adult-mentor safety certifications, and step up as peer coaches guiding younger neighbourhood kids while earning meal credits, transport support, and verified NYAA Service Learning hours.
 
 ## 1. Problem & Needs
 
@@ -14,14 +22,14 @@ Youth development research explains what keeps older youths engaged. A 2025 stud
 
 ## 2. Existing Singapore Programmes & Gap
 
-| Initiative | What It Does Well | What Is Still Missing for Ages 15 to 25 |
-| --- | --- | --- |
-| [**SG Youth Plan 12 Third Spaces & *SCAPE**](https://www.youthplan.gov.sg/connected/developing-third-spaces/) | Free youth hubs across central and heartland estates including Yishun, Chai Chee, Woodlands, Marine Parade, Serangoon, Bidadari, and Dakota with studios and community builders | Each hub only has equipment stored on site, with no shared pool across hubs or clear path for youths to become peer coaches |
-| [**NLB MakeIT at Libraries**](https://www.nlb.gov.sg/main/services/MakeIT-at-Libraries) | Free heartland makerspaces for ages 15+ with 3D printers, digital cutters, robotics, and sewing machines | Built for solo tinkering inside libraries, with no path to coach younger kids or referrals from youth workers |
-| [**3Pumpkins (Tak Takut Kids Club)**](https://www.3pumpkins.co/taktakutkidsclub) | Void-deck third spaces in Boon Lay and Lengkok Bahru for ages 7 to 14, guiding older alumni aged 13+ into youth leader and assistant coach roles | Operates in 2 estates only |
-| [**Impart SG**](https://www.impart.sg/services/) & [**SHINE Clubhouse Collective**](https://www.shine.org.sg/community-social-work-services) | Sports, creative programmes, and rental-block social work that bring vulnerable youths back as mentors | Rely closely on dedicated social workers and caseworkers, which makes them hard to run at every neighbourhood hub |
-| [**MSF Youth GO!**](https://fycs.org/youth/youth-go/) | Street outreach and case support for at-risk youths aged 12 to 21 | Focuses on street outreach and helping youths get back on track, so youth workers still need local hobby spaces to refer them to |
-| [**Youth Corps Singapore**](https://youthcorps.nyc.gov.sg/), [**Volunteer.gov.sg**](https://www.volunteer.gov.sg/) & [**Youthbank**](https://heartware.org/) | National volunteer matching portals connecting youths to community causes | Depend on youths taking the first step to sign up for preset shifts or events |
+  | Initiative                                                                                                                                                   | What It Does Well                                                                                                                                                               | What Is Still Missing for Ages 15 to 25                                                                                          |
+  | ---                                                                                                                                                          | ---                                                                                                                                                                             | ---                                                                                                                              |
+  | [**SG Youth Plan 12 Third Spaces & *SCAPE**](https://www.youthplan.gov.sg/connected/developing-third-spaces/)                                                | Free youth hubs across central and heartland estates including Yishun, Chai Chee, Woodlands, Marine Parade, Serangoon, Bidadari, and Dakota with studios and community builders | Each hub only has equipment stored on site, with no shared pool across hubs or clear path for youths to become peer coaches      |
+  | [**NLB MakeIT at Libraries**](https://www.nlb.gov.sg/main/services/MakeIT-at-Libraries)                                                                      | Free heartland makerspaces for ages 15+ with 3D printers, digital cutters, robotics, and sewing machines                                                                        | Built for solo tinkering inside libraries, with no path to coach younger kids or referrals from youth workers                    |
+  | [**3Pumpkins (Tak Takut Kids Club)**](https://www.3pumpkins.co/taktakutkidsclub)                                                                             | Void-deck third spaces in Boon Lay and Lengkok Bahru for ages 7 to 14, guiding older alumni aged 13+ into youth leader and assistant coach roles                                | Operates in 2 estates only                                                                                                       |
+  | [**Impart SG**](https://www.impart.sg/services/) & [**SHINE Clubhouse Collective**](https://www.shine.org.sg/community-social-work-services)                 | Sports, creative programmes, and rental-block social work that bring vulnerable youths back as mentors                                                                          | Rely closely on dedicated social workers and caseworkers, which makes them hard to run at every neighbourhood hub                |
+  | [**MSF Youth GO!**](https://fycs.org/youth/youth-go/)                                                                                                        | Street outreach and case support for at-risk youths aged 12 to 21                                                                                                               | Focuses on street outreach and helping youths get back on track, so youth workers still need local hobby spaces to refer them to |
+  | [**Youth Corps Singapore**](https://youthcorps.nyc.gov.sg/), [**Volunteer.gov.sg**](https://www.volunteer.gov.sg/) & [**Youthbank**](https://heartware.org/) | National volunteer matching portals connecting youths to community causes                                                                                                       | Depend on youths taking the first step to sign up for preset shifts or events                                                    |
 
 **4thspace** plugs into Singapore's existing heartland third spaces and People's Association Youth Networks as a shared hobby equipment pool and youth peer coaching pathway.
 
@@ -41,17 +49,17 @@ Clear roles protect younger children, place room rules under the host venue, and
 
 ### Shared Responsibility
 
-* **Host organisation:** Sets room safety rules, age limits, room headcount caps, and child protection policies using its existing venue rules.
-* **Adult volunteer mentor:** Teaches hands-on skills, runs practical safety checkoffs, and stays present to supervise every beginner workshop.
-* **Youth participant and peer coach:** Signs the safety pledge, keeps borrowing privileges active through clean returns, and once certified, co-leads beginner sessions as a peer coach for younger kids under adult supervision.
+- **Host organisation:** Sets room safety rules, age limits, room headcount caps, and child protection policies using its existing venue rules.
+- **Adult volunteer mentor:** Teaches hands-on skills, runs practical safety checkoffs, and stays present to supervise every beginner workshop.
+- **Youth participant and peer coach:** Signs the safety pledge, keeps borrowing privileges active through clean returns, and once certified, co-leads beginner sessions as a peer coach for younger kids under adult supervision.
 
 ### Equipment Risk Levels
 
-| Risk Level | Example Equipment | Safety Requirement | Borrowing & Theft Control |
-| --- | --- | --- | --- |
-| **Low Risk** | Art kits, acoustic guitars, sports balls | Basic room rules | Available immediately for on-site use |
-| **Medium Risk** | Cameras, drawing tablets, DJ controllers, podcast mics | Adult mentor tool briefing | Unlocks after consistent clean returns on low-risk equipment |
-| **High Risk** | Indoor caged drones under 250g, soldering stations, maker kits | Age limits, indoor room caps under 50 participants per [CAAS indoor UA rules](https://sso.agc.gov.sg/SL/ANA1966-S833-2019), and adult supervision | Unlocks after adult mentor certification; take-home loans or starter kits require sustained peer coaching |
+  | Risk Level      | Example Equipment                                              | Safety Requirement                                                                                                                                | Borrowing & Theft Control                                                                                 |
+  | ---             | ---                                                            | ---                                                                                                                                               | ---                                                                                                       |
+  | **Low Risk**    | Art kits, acoustic guitars, sports balls                       | Basic room rules                                                                                                                                  | Available immediately for on-site use                                                                     |
+  | **Medium Risk** | Cameras, drawing tablets, DJ controllers, podcast mics         | Adult mentor tool briefing                                                                                                                        | Unlocks after consistent clean returns on low-risk equipment                                              |
+  | **High Risk**   | Indoor caged drones under 250g, soldering stations, maker kits | Age limits, indoor room caps under 50 participants per [CAAS indoor UA rules](https://sso.agc.gov.sg/SL/ANA1966-S833-2019), and adult supervision | Unlocks after adult mentor certification; take-home loans or starter kits require sustained peer coaching |
 
 ## 5. Adult-Side Platform
 
@@ -65,36 +73,36 @@ Our software runs on the coordinator's device so youths check in with only a phy
 
 ### Stack & APIs
 
-* **Next.js**
-* **Google Gemini API:** Inspects equipment return photos against a parts checklist. `GEMINI_API_KEY`
-* **Browser MediaDevices API:** Captures live webcam video for QR scanning and return photos.
-* **Vercel**
+- **Next.js**
+- **Google Gemini API:** Inspects equipment return photos against a parts checklist. `GEMINI_API_KEY`
+- **Browser MediaDevices API:** Captures live webcam video for QR scanning and return photos.
+- **Vercel**
 
 ## 6. Singapore Ecosystem, Sustainability & Pilot Rollout
 
 ### Spaces, Funding & How It Pays for Itself
 
-* **Rent-free spaces:** Co-locates inside MCCY and NYC's [12 SG Youth Plan third spaces](https://www.youthplan.gov.sg/connected/developing-third-spaces/) and [95 PA Youth Network Community Clubs](https://www.pa.gov.sg/our-programmes/youth/).
-* **Seed funding:** Covers initial equipment purchases and launch costs through MCCY and NYC's [$20 million SG Youth Plan fund](https://www.youthplan.gov.sg/contribute/youth-led-projects/) supporting 3,000 youth-led projects over 5 years, alongside [NYC Young ChangeMakers grants](https://www.nyc.gov.sg/programmes-grants/grants/young-changemakers/) of $3,000 to $5,000.
-* **How workshops pay for themselves:** Community Clubs and youth hubs routinely pay commercial vendors $60 to $120 per hour to run school-holiday youth workshops. Letting certified 4thspace youth peer coaches co-lead beginner workshops for $15 to $25 per session in meal credits or allowances costs hosts much less than commercial vendors, while helping youths who need money right away.
-* **Equipment & maintenance pipeline:** Sources hobby equipment from polytechnic and university interest-club upgrade cycles and funds consumables, repairs, and specialised kits through corporate cash sponsorships routed via an approved Institution of a Public Character partner. Under Singapore's [Budget 2026 IRAS rules](https://www.iras.gov.sg/taxes/corporate-income-tax/income-deductions-for-companies/business-expenses/tax-treatment-of-business-expenses-(a-f)), approved cash donations to IPCs qualify for a 250% tax deduction through 31 Dec 2029. For laptop kits, 4thspace mirrors [Engineering Good's Digital Inclusion programme](https://www.engineeringgood.org/digital-inclusion), which has refurbished and distributed over 9,000 laptops across 200+ social service agencies.
-* **Adult mentor pipeline:** Recruits technical mentors from polytechnic and university interest clubs, retired craftsmen, and corporate skill volunteers, while mapping youths' peer coaching hours directly to [NYAA Service Learning](https://nyaa.org/service-learning/) milestones of 20 hours for Bronze, 40 hours for Silver, and 60 hours for Gold.
+- **Rent-free spaces:** Co-locates inside MCCY and NYC's [12 SG Youth Plan third spaces](https://www.youthplan.gov.sg/connected/developing-third-spaces/) and [95 PA Youth Network Community Clubs](https://www.pa.gov.sg/our-programmes/youth/).
+- **Seed funding:** Covers initial equipment purchases and launch costs through MCCY and NYC's [$20 million SG Youth Plan fund](https://www.youthplan.gov.sg/contribute/youth-led-projects/) supporting 3,000 youth-led projects over 5 years, alongside [NYC Young ChangeMakers grants](https://www.nyc.gov.sg/programmes-grants/grants/young-changemakers/) of $3,000 to $5,000.
+- **How workshops pay for themselves:** Community Clubs and youth hubs routinely pay commercial vendors $60 to $120 per hour to run school-holiday youth workshops. Letting certified 4thspace youth peer coaches co-lead beginner workshops for $15 to $25 per session in meal credits or allowances costs hosts much less than commercial vendors, while helping youths who need money right away.
+- **Equipment & maintenance pipeline:** Sources hobby equipment from polytechnic and university interest-club upgrade cycles and funds consumables, repairs, and specialised kits through corporate cash sponsorships routed via an approved Institution of a Public Character partner. Under Singapore's [Budget 2026 IRAS rules](https://www.iras.gov.sg/taxes/corporate-income-tax/income-deductions-for-companies/business-expenses/tax-treatment-of-business-expenses-(a-f)), approved cash donations to IPCs qualify for a 250% tax deduction through 31 Dec 2029. For laptop kits, 4thspace mirrors [Engineering Good's Digital Inclusion programme](https://www.engineeringgood.org/digital-inclusion), which has refurbished and distributed over 9,000 laptops across 200+ social service agencies.
+- **Adult mentor pipeline:** Recruits technical mentors from polytechnic and university interest clubs, retired craftsmen, and corporate skill volunteers, while mapping youths' peer coaching hours directly to [NYAA Service Learning](https://nyaa.org/service-learning/) milestones of 20 hours for Bronze, 40 hours for Silver, and 60 hours for Gold.
 
 ### 12-Week Pilot Plan & Success Metrics
 
 Launch at 1 heartland SG Youth Plan hub paired with 1 nearby PA Youth Network such as The Chop Community in Yishun and Nee Soon Central, starting with 20 youths, 5 modular equipment kits, and 4 rotating adult volunteer mentors:
 
-| Metric | 12-Week Pilot Target | Why It Matters |
-| --- | --- | --- |
-| 4-week youth return rate | 60% or higher | Proves hobby access holds attention past the first drop-in |
-| Learner-to-peer-coach conversion | 30% or higher, or at least 6 certified youths | Shows youths are moving from learners to community peer coaches |
-| Equipment loss or unrepairable damage | Below 5% of checkouts | Shows trust levels and return checks protect donated equipment |
-| Workshop cost vs commercial vendor | 50%+ cost reduction per session | Shows hosts save money every session, keeping the programme running |
+  | Metric                                | 12-Week Pilot Target                          | Why It Matters                                                      |
+  | ---                                   | ---                                           | ---                                                                 |
+  | 4-week youth return rate              | 60% or higher                                 | Proves hobby access holds attention past the first drop-in          |
+  | Learner-to-peer-coach conversion      | 30% or higher, or at least 6 certified youths | Shows youths are moving from learners to community peer coaches     |
+  | Equipment loss or unrepairable damage | Below 5% of checkouts                         | Shows trust levels and return checks protect donated equipment      |
+  | Workshop cost vs commercial vendor    | 50%+ cost reduction per session               | Shows hosts save money every session, keeping the programme running |
 
 ### Key Risks & Mitigations
 
-* **Niche equipment missing nearby:** When a youth's nearest room lacks a specific kit, having to travel across town makes them lose interest. Coordinators track unmet hobby requests logged at check-in so nearby hubs can swap modular equipment kits where the most youths are asking for them.
-* **Hardest first step into the room:** Youths managing heavy caregiving duties or mental health struggles rarely walk into a new space alone. 4thspace partners with [MSF Youth GO!](https://fycs.org/youth/youth-go/) outreach workers and school counsellors to introduce hesitant youths on day 1, after which peer belonging and skill mastery sustain attendance.
+- **Niche equipment missing nearby:** When a youth's nearest room lacks a specific kit, having to travel across town makes them lose interest. Coordinators track unmet hobby requests logged at check-in so nearby hubs can swap modular equipment kits where the most youths are asking for them.
+- **Hardest first step into the room:** Youths managing heavy caregiving duties or mental health struggles rarely walk into a new space alone. 4thspace partners with [MSF Youth GO!](https://fycs.org/youth/youth-go/) outreach workers and school counsellors to introduce hesitant youths on day 1, after which peer belonging and skill mastery sustain attendance.
 
 ## 7. References
 

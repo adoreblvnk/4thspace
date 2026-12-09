@@ -10,7 +10,7 @@ routerMode: hash
 layout: lead
 index: "01"
 bg: mesh
-subtitle: "An extension of Singapore's third spaces that turns heartland youth <em>interests</em> into community leadership.<br><br>Community Service Track, Youth Impact Hack 2026<br>Joseph, Joey, HM, Aslam"
+subtitle: "An extension of Singapore's third spaces that turns heartland youth <em>interests</em> into community leadership.<br><br>Community Service Track, Youth Impact Hack 2026<br>Joseph, Joey, Hao Ming, Aslam"
 ---
 
 <div class="hero-cover-backdrop">
@@ -139,38 +139,20 @@ layout: default
 transition: slide-down | slide-up
 ghost: "LIVE"
 bg: mesh
-title: "Adult-side platform: <em>live demo</em>"
+title: "4thspace: <em>live demo</em>"
 ---
 
-<div class="grid-3">
-  <div class="p-card">
-    <Icon name="lucide:scan-line" size="1.75rem" />
-    <div class="p-card-title olive">QR Crew Card</div>
-    <div class="p-card-sub">Webcam check-in that logs visits, hobby tags, and trust tier</div>
-  </div>
-  <div class="p-card">
-    <Icon name="lucide:camera" size="1.75rem" />
-    <div class="p-card-title rust">Risk-Gated Lending</div>
-    <div class="p-card-sub">Automated tier checks paired with Gemini photo return inspection</div>
-  </div>
-  <div class="p-card">
-    <Icon name="lucide:award" size="1.75rem" />
-    <div class="p-card-title ochre">Skill Sign-Off</div>
-    <div class="p-card-sub">Adult mentor certification that matches youths to junior workshops</div>
-  </div>
-</div>
-
 <div class="p-strip">
-  Everything runs in the coordinator's browser so youths only need a <span class="hl-warm">physical QR card</span> to participate.
+  From what a youth cares about to a verified session and practical support.
 </div>
 
 <!--
-[2:10 - 3:25 | 75s LIVE PROTOTYPE DEMO]
-Everything runs in the coordinator's browser so youths only need a physical QR card to participate. Let us switch straight into the live prototype now.
-[Switch immediately to live Next.js prototype screen for ~65 seconds]
-1. Scan Bob's QR Crew Card via webcam -> shows attendance, hobby tags, and trust tier.
-2. Check out equipment -> deterministic tier rules gate access; capture a return photo -> Gemini checks the parts checklist and flags missing or intact pieces before updating trust points.
-3. Adult mentor signs off Bob's practical certification -> Bob is matched as a youth peer coach for Saturday's beginner workshop for 10 to 14 year olds.
+[1:55 - 3:10 | 75s LIVE DEMO]
+Pre-stage: Alex logged in on desktop, Partner staff logged in on phone.
+1. Click A icon -> Profile & interests -> select Science & Technology + Coding & Robotics -> Save changes. ("Alex starts by picking what he actually likes, such as science and robotics.")
+2. Click Discover -> Stargazing Night Guide -> Join this activity -> Confirm my place -> QR code appears. ("He finds a nearby session, books his spot in two clicks, and gets his QR pass.")
+3. Hold up phone in face bubble -> Scan with camera on desktop QR -> Check in -> Verify completion and issue rewards. ("At the session, staff scan his pass to check him in, then verify completion when he finishes.")
+4. Close modal -> click Rewards -> show updated vouchers. ("Back in Alex's wallet, his meal voucher and transport credit appear right away.")
 -->
 
 ---
