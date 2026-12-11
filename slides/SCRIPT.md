@@ -1,103 +1,108 @@
 # 4thspace Pitch Script
 
 **Event:** Youth Impact Hack 2026, Community Service Track\
-**Runtime:** 5:00 total (3:25 slides, 1:35 live prototype demo)\
-**Deck:** `slides/slides.md` (Slides 1 to 9 presented; Slides 10 and 11 are FAQ; Slides 12 and 13 are references)
+**Runtime:** 5:00 total (3:50 slides, 0:45 live app demo, 0:25 buffer)\
+**Deck:** `slides/slides.md` (Slides 1 to 10 presented; Slides 11 to 13 are FAQ; Slides 14 to 16 are references)
 
 ## Slide 1: 4thspace (0:00 to 0:15, 15s)
 
-Hi everyone, we are 4thspace, an extension of Singapore's third spaces that turns heartland youth interests into community leadership. We are working on the Community Service track for disadvantaged youths aged 15 to 25.
+Hi everyone, we are 4thspace, an extension of Singapore's third spaces that turns heartland youth interests into leadership. We serve youths aged 15 to 25 living in rental and 1 to 3-room flats who lack money and home space for their hobbies.
 
-## Slide 2: 2 Barriers Keep Heartland Youths Aged 15 to 25 Away (0:15 to 0:40, 25s)
+## Slide 2: Youths in Rental and 1 to 3-Room Flats Lack Space and Backing (0:15 to 0:45, 30s)
 
-Disadvantaged youths in Singapore rarely join community service for 2 reasons.
+3 numbers show why this group needs support.
 
-First is cost and space at home. Over half of lower-income ComLink+ families have not reached full household stability yet. When money is tight, teenagers cannot afford $800 cameras or drawing tablets, and crowded flats leave nowhere to practise.
+`[Click 1: Parliamentary reply]` First, a February 2026 parliamentary reply showed 2-room rental flats with kids hold a median of 4 residents, leaving little space at home.
 
-Second is busy schedules and doubts about volunteering. Only 20% of youths volunteered, because family duties and thinking you need spare money keep them away.
+`[Click 2: IPS 2026 survey]` Second, an IPS 2026 survey of 1,500 parents found children in 1 to 3-room flats get 2.5 hours of weekly enrichment versus 5 in landed homes, and I should note this survey covered primary-school children.
 
-## Slide 3: Why Skill-Focused Mentoring Outperforms Generic Portals (0:40 to 1:05, 25s)
+`[Click 3: Children's Society]` Third, Children's Society research found 9 in 10 low-income children face adversity where trusted adults should step in.
 
-Youth research shows why regular volunteer portals miss this group.
+## Slide 3: 4 Key Barriers That 4thspace Directly Addresses (0:45 to 1:15, 30s)
 
-`[Click 1: Targeted mentoring]` Skill-based mentoring delivers more than double the impact of general befriending.
+Our needs assessment surfaced 4 root barriers keeping these youths away, and 4thspace answers each one.
 
-`[Click 2: Structured skill-building]` Structured skill-building also builds independence and confidence far better than hanging out at a park.
+`[Click 1: Cost and tight home space]` Over half of ComLink+ families lack full stability, blocking expensive equipment, so we place a shared equipment pool in local hubs.
 
-`[Click 3: Highlighted takeaway]` When youths build a real skill in something they care about, stepping up to lead in the community follows naturally.
+`[Click 2: Work and caregiving duties]` NVPC found only 20% of youths volunteered due to work and family care, so we run drop-in sessions with no fixed shifts.
 
-## Slide 4: 4thspace Adds an Equipment Pool to Singapore's Spaces (1:05 to 1:25, 20s)
+`[Click 3: Low confidence to join]` Youths start from their own hobby rather than forcing them.
 
-Singapore already has heartland third spaces, library makerspaces, estate-based mentoring groups, and volunteer portals.
+`[Click 4: Lack of trusted guidance]` Adult mentoring builds the skill safely before youths guide peers.
 
-`[Click 1: Bottom strip]` None of them pair a shared hobby equipment pool with a youth peer coaching path, so 4thspace plugs directly into these existing spaces to add both.
+## Slide 4: Empowerment Comes Naturally After Developing Real Skills (1:15 to 1:40, 25s)
 
-## Slide 5: Learn, Certify, Peer Coach (1:25 to 1:55, 30s)
+Research backs why this model empowers disadvantaged youths.
 
-Here is how the loop works with Bob, a 17-year-old who likes drones.
+`[Click 1: Targeted skill mentoring]` Christensen's studies showed targeted skill mentoring delivers over double the effect of general befriending.
 
-First, Bob walks into his local third space, gets a physical QR Crew Card, and starts using low-risk equipment on site, so each time he returns equipment clean and on time, his trust score goes up.
+`[Click 2: Cross-age peer coaching]` Burton's 2022 analysis found cross-age peer mentoring delivers more than double the effect of adult-only mentoring.
 
-Second, once he builds enough trust, an adult volunteer mentor teaches him with indoor drones and certifies him after a hands-on safety check.
+`[Click 3: Empowerment for coaches]` Karcher showed teen peer mentors gain self-esteem and connectedness themselves, so building skill builds leadership naturally.
 
-Third, once he is certified, Bob becomes a youth peer coach who helps run beginner sessions for 13 to 16 year olds while an adult mentor supervises, earning him hot meal credits and a chance to borrow or earn a starter kit.
+## Slide 5: 4thspace Adds an Equipment Pool to Singapore's Spaces (1:40 to 2:00, 20s)
 
-## Slide 6: Live Demo (1:55 to 3:10, 75s)
+Singapore already has 12 SG Youth Plan hubs, library makerspaces, estate mentoring programmes, and volunteer portals.
 
-`[Pre-stage: Desktop already logged in as Alex on fourthspace.lovable.app. Phone already logged in as Partner staff demo on /portal.]`
+`[Click 1: Bottom strip]` None of them pair a shared equipment pool with a youth peer coaching pathway, so 4thspace plugs into existing hubs to add both.
 
-`[Action: Switch from Slidev to Desktop browser]`
-> **Say:** "Let us jump straight into the live demo as Alex."
+## Slide 6: Learn, Certify, Peer Coach (2:00 to 2:30, 30s)
 
-1. **Indicating interest**
-   - `[Click]` Top-right green **A** profile icon → **Profile & interests**.
-   - `[Click]` Under interests, select **Science & Technology** and **Coding & Robotics** → click **Save changes**.
-   - **Say:** "Alex starts by picking what he actually likes, such as science and robotics."
+Here is how the loop works with Alex, a 17-year-old who loves drones.
 
-2. **Registering and getting the QR pass**
-   - `[Click]` **Discover** in the top navbar → click **Stargazing Night Guide**.
-   - `[Click]` **Join this activity** → **Confirm my place** so the QR code appears on screen.
-   - **Say:** "He finds a nearby session, books his spot, and gets his QR pass."
+First, he walks into his local hub, gets a QR Crew Card, and builds trust on low-risk gear through clean returns.
 
-3. **Check-in and verification on phone**
-   - `[Hold up phone in face bubble]` Tap **Scan with camera** on the Organiser tab and scan the QR code on your desktop screen.
-   - `[Tap on phone]` **Check in** → **Verify completion and issue rewards**.
-   - **Say:** "At the session, staff scan his pass to check him in, then verify completion when he finishes."
+Second, an adult mentor teaches him on indoor drones and certifies him.
 
-4. **Rewards wallet**
-   - `[Click on desktop]` Close the pass modal → click **Rewards** in the top navbar.
-   - **Say:** "Back in Alex's wallet, his meal voucher and transport credit appear right away."
+Third, trained youths like him coach younger kids under adult supervision, earning meal credits and starter kit eligibility.
 
-`[Switch back to Slidev and advance to Slide 7]`
+## Slide 7: From 1 Quick Check-In to Offline Mentoring (2:30 to 3:15, 45s Live Demo)
 
-## Slide 7: Safety & Trust Tiers (3:30 to 3:50, 20s)
+`[Pre-stage: Desktop browser logged in as Alex on fourthspace.lovable.app, with Organiser /portal open in a second tab.]`
 
-Safety and theft prevention come down to clear roles and simple rules.
+`[Reach Slide 7 -> switch straight to Desktop browser]`
+> **Say:** "Our app has 1 job: get a disadvantaged youth like Alex into a room with an adult mentor, because everything that matters happens offline."
 
-`[Click 1: Shared roles]` Adult mentors teach skills and supervise every junior workshop, youth peer coaches help guide younger kids, and youth learners sign the safety form and build trust through undamaged returns.
+1. **Pick an interest**
+   - `[Click]` Profile icon **A** → **Profile & interests** → select **Science & Technology** → **Save changes**.
+   - **Say:** "Alex starts by picking an interest he actually cares about."
+2. **Book & get QR pass**
+   - `[Click]` **Discover** → **Stargazing Night Guide** → **Join this activity** → **Confirm my place** so the QR pass appears.
+   - **Say:** "He reserves a nearby drop-in slot in 2 clicks and gets his QR pass."
+3. **Verify & Rewards**
+   - `[Switch to Organiser tab]` **Check in** → **Verify completion and issue rewards**, then flip back to **Rewards** on Alex's tab.
+   - **Say:** "Staff scan his pass at the door to unlock equipment and issue meal support, while real mentoring and friendships happen face to face in the room."
 
-`[Click 2: 3 risk tiers]` Equipment unlocks across 3 risk tiers so high-risk items stay under safety rules and adult supervision.
+`[Switch back to Slidev and advance straight to Slide 8]`
 
-## Slide 8: How 4thspace Pays for Itself (3:50 to 4:15, 25s)
+## Slide 8: Safety and Trust Tiers (3:15 to 3:40, 25s)
 
-For this to last, it has to pay for itself after launch grants. Community Clubs normally pay commercial vendors $60 to $120 an hour to run school-holiday workshops. Paying certified 4thspace youth peer coaches in meal credits or allowances cuts costs by more than half while helping youths.
+Safety sits inside clear roles.
 
-`[Click 1: Rent-free spaces]` Rooms are rent-free inside the 12 SG Youth Plan hubs and 95 PA Youth Networks.
+`[Click 1: Shared roles]` Adult mentors teach and supervise every workshop, peer coaches guide beginners, and learners unlock 3 equipment risk tiers through clean returns.
 
-`[Click 2: 2026 seed funding]` Seed grants come from National Youth Council.
+## Slide 9: How 4thspace Pays for Itself (3:40 to 4:25, 45s)
 
-`[Click 3: Equipment & upkeep]` Ongoing equipment will come from poly and uni club equipment upgrades.
+Workshops must pay for themselves after launch grants.
 
-## Slide 9: Closing (4:15 to 4:25, 10s)
+`[Click 1: Small, supervised sessions]` 4thspace uses free rooms inside SG Youth Plan hubs and PA Youth Networks. We keep every session small at under 10 youths, so it feels welcoming. Where typical CC workshops run $90 or more per session, paying a peer coach $30 in meal and transport allowances, $25 for adult supervision, and $10 for gear upkeep brings the session to $65, saving hosts money while a trained adult mentor or staff supervises and handles admin.
+
+`[Click 2: Rent-free hubs & seed funds]` Launch kits tap National Youth Council's $20 million fund and $5,000 Young ChangeMakers grants, while poly and uni club upgrades plus IPC corporate sponsors sustain equipment.
+
+## Slide 10: Closing (4:25 to 4:40, 15s)
 
 4thspace is an extension of Singapore's third spaces that turns heartland youth interests into community leadership. Thank you.
 
 ## FAQ Talking Points (For Q&A Only)
 
-### FAQ Slide 10: 12-Week Heartland Pilot & Targets
+### FAQ Slide 11: 12-Week Heartland Pilot and Targets
 
-We pair 1 SG Youth Plan hub with 1 nearby PA Youth Network, starting with 20 youths, 5 equipment kits, and 4 rotating adult mentors. Coaching hours count toward NYAA Service Learning tracks of 20 to 60 hours, and we track 2 main targets: at least 60% of youths returning after 4 weeks, and 30% or more stepping up into youth peer coaches.
+We pair 1 SG Youth Plan hub with 1 nearby PA Youth Network, running small workshops of 5 to 10 youths with 5 modular kits and 4 rotating adult mentors. Younger kids span ages 10 to 16 while peer coaches start at 15 and above, leaving an intentional overlap at 15 to 16 because youths mature differently. Coaching hours map to NYAA 20 to 60-hour tracks, targeting a 60% 4-week return rate and 30% conversion to peer coaches.
 
-### FAQ Slide 11: Key Risks & Funding FAQ
+### FAQ Slide 12: Key Risks, Supervision, and Funding FAQ
 
-Walking into a new space alone is the hardest step, so we work with MSF Youth GO! outreach workers and school counsellors to introduce hesitant youths on day 1. When a hub lacks a niche kit, nearby hubs swap equipment based on the hobby requests logged at check-in. For extra repairs or specialised kits, corporate cash sponsorships can be routed through an approved IPC partner, giving companies a 250% IRAS tax deduction through 2029.
+Walking into a new space alone is hard, so MSF Youth GO! workers and school counsellors make day-1 introductions. Every workshop always has a paid venue staff or trained adult volunteer handling safety and admin so youths never carry administrative work. Hubs swap modular kits based on logged requests, and corporate cash sponsorships routed through an approved IPC partner qualify for a 250% IRAS tax deduction through 2029.
+
+### FAQ Slide 13: Educator and Mentor Field Feedback (5 Real Contacts)
+
+We spoke with 5 Singapore educators and youth leaders across Canberra Secondary and Raffles Institution, an ITE student and freelance instructor from a Bukit Timah rental flat, a primary and secondary private tutor, a Cornerstone Church youth leader, and a former secondary history teacher. All 5 confirmed that introverted or struggling youths avoid big CCAs and strongly backed 15+ peer coaching for ages 10 to 16, where smaller families or strained single-parent homes leave few role models. To avoid overloading teachers or losing continuity when uni volunteers have exams, teachers only drop 1 quick interest link, bring-a-friend passes ease day 1, and steady hub coordinators plus local peer coaches maintain weekly relationships while rotating uni clubs teach short technical clinics.

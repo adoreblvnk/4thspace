@@ -4,7 +4,7 @@
   "scripts": {
     "dev": "slidev",
     "build": "slidev build",
-    "export": "slidev export",
+    "export": "playwright install chromium && slidev export --format pptx --output 4thspace.pptx",
     "lint": "tahta-lint slides.md"
   },
   "dependencies": {

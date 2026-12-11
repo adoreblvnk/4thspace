@@ -275,11 +275,11 @@
   padding-top: 0.35rem !important;
 }
 
-/* Slide 3 custom visual impact split (giant 2x + photo left, compact icon cards right) */
+/* Slide 4 custom visual impact split (giant 2x + photo left, compact icon cards right) */
 .impact-split {
   display: grid;
-  grid-template-columns: 0.88fr 1.12fr;
-  gap: 2.2rem;
+  grid-template-columns: 0.84fr 1.16fr;
+  gap: 1.75rem;
   align-items: stretch;
   width: 100%;
 }
@@ -288,19 +288,19 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.7rem;
 }
 
 .impact-hero {
   display: flex;
   align-items: baseline;
-  gap: 0.9rem;
+  gap: 0.85rem;
 }
 
 .impact-num {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 6.4rem;
+  font-size: 5.2rem;
   line-height: 0.92;
   letter-spacing: -0.03em;
   color: var(--accent);
@@ -308,13 +308,13 @@
 
 .impact-kicker {
   font-family: var(--font-display);
-  font-size: 1.35rem;
-  line-height: 1.22;
+  font-size: 1.18rem;
+  line-height: 1.2;
   color: var(--fg);
 }
 
 .impact-photo-wrap {
-  height: 215px;
+  height: 190px;
 }
 
 .impact-photo-wrap img {
@@ -326,7 +326,29 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.55rem;
+}
+
+.impact-right .p-card {
+  padding: 0.62rem 1rem;
+}
+
+.impact-right .p-card-head {
+  margin-bottom: 0.12rem;
+}
+
+.impact-right .p-card-title {
+  font-size: 0.98rem;
+}
+
+.impact-right .p-card-sub {
+  font-size: 0.86rem;
+  line-height: 1.3;
+}
+
+.impact-right .p-strip.compact {
+  padding: 0.58rem 1rem;
+  font-size: 0.9rem;
 }
 
 /* Slide 5 Diagram: span note cleanly centered across full slide width */
@@ -514,4 +536,152 @@
   .slidev-layout::after {
     display: none !important;
   }
+}
+
+/* ===== SLIDE 2 STATS + TILTED RESEARCH CLIPPINGS ===== */
+
+.slidev-layout:has(.slide2-wrap) {
+  padding-bottom: 1.2rem !important;
+}
+
+.slidev-layout:has(.slide2-wrap) h2 {
+  margin-bottom: 0.55rem !important;
+}
+
+.slidev-layout:has(.slide2-wrap) .l-body {
+  padding-top: 0 !important;
+  justify-content: center !important;
+}
+
+.slidev-layout:has(.slide2-wrap) .fit {
+  justify-content: center !important;
+}
+
+.slidev-layout:has(.slide2-wrap) .fit-inner {
+  transform: none !important;
+  width: 100%;
+}
+
+.slide2-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  width: 100%;
+}
+
+.slide2-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
+  text-align: center;
+}
+
+.s2-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.22rem;
+}
+
+.s2-icon {
+  font-size: 1.4rem;
+  opacity: 0.9;
+}
+
+.s2-num-row {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 3.8rem;
+  line-height: 0.96;
+  letter-spacing: -0.025em;
+}
+
+.s2-unit {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+.s2-label {
+  font-size: 0.9rem;
+  line-height: 1.3;
+  color: var(--fg-dim);
+  max-width: 21rem;
+}
+
+.s2-warn { color: var(--warn); }
+.s2-info { color: var(--info); }
+.s2-bad  { color: var(--bad); }
+
+.evidence-desk {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.3rem;
+  align-items: start;
+  padding: 0.25rem 0 0;
+}
+
+.evidence-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.evidence-card.tilt-left {
+  transform: rotate(-2.2deg);
+}
+
+.evidence-card.tilt-right {
+  transform: rotate(1.7deg) translateY(3px);
+}
+
+.evidence-card.tilt-slight {
+  transform: rotate(-1.5deg);
+}
+
+.evidence-card.slidev-vclick-hidden.tilt-left {
+  transform: rotate(-6deg) translateY(16px) scale(0.95) !important;
+}
+
+.evidence-card.slidev-vclick-hidden.tilt-right {
+  transform: rotate(5deg) translateY(16px) scale(0.95) !important;
+}
+
+.evidence-card.slidev-vclick-hidden.tilt-slight {
+  transform: rotate(-5deg) translateY(16px) scale(0.95) !important;
+}
+
+.evidence-shot {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 225px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(32, 25, 15, 0.14);
+  border: 1px solid rgba(32, 25, 15, 0.08) !important;
+}
+
+.evidence-caption {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--fg-dim);
+  letter-spacing: 0.01em;
+}
+
+.slidev-layout:has(.slide-bottom-source) .fit-inner {
+  transform: none !important;
+  width: 100%;
+}
+
+.slide-bottom-source {
+  position: absolute;
+  bottom: -1.55rem;
+  left: 0;
+  right: 0;
+  font-size: 0.72rem;
+  line-height: 1.25;
+  color: var(--fg-dim);
+  opacity: 0.85;
+  pointer-events: none;
 }
