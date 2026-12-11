@@ -42,15 +42,31 @@ Second, once he builds enough trust, an adult volunteer mentor teaches him with 
 
 Third, once he is certified, Bob becomes a youth peer coach who helps run beginner sessions for 13 to 16 year olds while an adult mentor supervises, earning him hot meal credits and a chance to borrow or earn a starter kit.
 
-## Slide 6: Adult-Side Platform & Live Demo (1:55 to 3:30, 95s)
+## Slide 6: Live Demo (1:55 to 3:10, 75s)
 
-Everything runs in the coordinator's browser, so youths only need a physical QR card to join. Let us jump straight into the live demo.
+`[Pre-stage: Desktop already logged in as Alex on fourthspace.lovable.app. Phone already logged in as Partner staff demo on /portal.]`
 
-`[Switch straight to live Next.js prototype for about 85 seconds]`
+`[Action: Switch from Slidev to Desktop browser]`
+> **Say:** "Let us jump straight into the live demo as Alex."
 
-1. **QR Crew Card check-in:** Scan Bob's physical QR card on the webcam to log his visit, tag his hobbies, and see his trust tier.
-2. **Risk-gated lending & return check:** Check out equipment based on his trust tier, then snap a return photo so Gemini checks the parts list and flags any missing or damaged pieces before updating his score.
-3. **Skill sign-off & peer coach match:** The adult mentor marks Bob's safety checkoff complete and pairs him as a youth peer coach for Saturday's beginner session for 13 to 16 year olds.
+1. **Indicating interest**
+   - `[Click]` Top-right green **A** profile icon → **Profile & interests**.
+   - `[Click]` Under interests, select **Science & Technology** and **Coding & Robotics** → click **Save changes**.
+   - **Say:** "Alex starts by picking what he actually likes, such as science and robotics."
+
+2. **Registering and getting the QR pass**
+   - `[Click]` **Discover** in the top navbar → click **Stargazing Night Guide**.
+   - `[Click]` **Join this activity** → **Confirm my place** so the QR code appears on screen.
+   - **Say:** "He finds a nearby session, books his spot, and gets his QR pass."
+
+3. **Check-in and verification on phone**
+   - `[Hold up phone in face bubble]` Tap **Scan with camera** on the Organiser tab and scan the QR code on your desktop screen.
+   - `[Tap on phone]` **Check in** → **Verify completion and issue rewards**.
+   - **Say:** "At the session, staff scan his pass to check him in, then verify completion when he finishes."
+
+4. **Rewards wallet**
+   - `[Click on desktop]` Close the pass modal → click **Rewards** in the top navbar.
+   - **Say:** "Back in Alex's wallet, his meal voucher and transport credit appear right away."
 
 `[Switch back to Slidev and advance to Slide 7]`
 
