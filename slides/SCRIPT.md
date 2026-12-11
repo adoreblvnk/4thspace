@@ -1,87 +1,98 @@
 # 4thspace Pitch Script
 
 **Event:** Youth Impact Hack 2026, Community Service Track\
-**Runtime:** 5:00 total (3:25 slides, 1:35 live prototype demo)\
-**Deck:** `slides/slides.md` (Slides 1 to 9 presented; Slides 10 and 11 are FAQ; Slides 12 and 13 are references)
+**Runtime:** 4:35 total (3:25 slides, 1:10 live prototype demo; 25s safety buffer under the 5:00 cap)\
+**Deck:** `slides/slides.md` (Slides 1 to 9 presented; Slides 10 to 13 are FAQ; Slides 14 to 17 are APA 7th references)
 
 ## Slide 1: 4thspace (0:00 to 0:15, 15s)
 
-Hi everyone, we are 4thspace, an extension of Singapore's third spaces that turns heartland youth interests into community leadership. We are working on the Community Service track for disadvantaged youths aged 15 to 25.
+Hi everyone, we are 4thspace, an extension of Singapore's third spaces that turns heartland youth interests into community leadership. For the Community Service track, we focus on lower-income heartland youths aged 15 to 21 in ComLink+, public rental, and MOE FAS households.
 
-## Slide 2: 2 Barriers Keep Heartland Youths Aged 15 to 25 Away (0:15 to 0:40, 25s)
+## Slide 2: 3 Barriers Keep Lower-Income Youths Aged 15 to 21 Away (0:15 to 0:50, 35s)
 
-Disadvantaged youths in Singapore rarely join community service for 2 reasons.
+Our needs assessment focuses on lower-income heartland youths aged 15 to 21, where 69% of secondary MOE FAS students are in Normal streams, over 70% of ITE students receive bursaries, and 75% of working 15 to 17 year olds are still schooling. 3 verified root causes hold them back.
 
-First is cost and space at home. Over half of lower-income ComLink+ families have not reached full household stability yet. When money is tight, teenagers cannot afford $800 cameras or drawing tablets, and crowded flats leave nowhere to practise.
+`[Click 1: Financial & bandwidth tax]` First, financial and bandwidth strain: 52.9% of STSPMF low-income families end the month at $0 or in debt, 41% of secondary beneficiaries get $40 or less a month, and 26% to 31% of young ITE and secondary workers work shifts while 27% report anxiety symptoms. Ong and colleagues proved in Singapore FSC clients that relieving debt improves cognitive function by 0.25 SD and cuts anxiety 11%.
 
-Second is busy schedules and doubts about volunteering. Only 20% of youths volunteered, because family duties and thinking you need spare money keep them away.
+`[Click 2: Cramped homes & caregiving]` Second, cramped home space and caregiving: 51% of 11,006 ComLink+ families have not reached stability, and 2-room rental flats average 46 sq m for 4 occupants, leaving no room to store hobby gear and pulling teens into sibling care.
 
-## Slide 3: Why Skill-Focused Mentoring Outperforms Generic Portals (0:40 to 1:05, 25s)
+`[Click 3: Entry friction, not apathy]` Third, entry friction, not apathy: hobbies rank #3 in NYC's 2025 survey, yet only 42% are satisfied with access, and 58% aged 15 to 19 do not know how to start.
 
-Youth research shows why regular volunteer portals miss this group.
+## Slide 3: Why Skill-First Empowerment Beats Charity Models (0:50 to 1:15, 25s)
 
-`[Click 1: Targeted mentoring]` Skill-based mentoring delivers more than double the impact of general befriending.
+Positive youth development research in Singapore shows why personal growth must come before volunteering.
 
-`[Click 2: Structured skill-building]` Structured skill-building also builds independence and confidence far better than hanging out at a park.
+`[Click 1: Empowerment over charity]` Chung and colleagues studied 843 disadvantaged Singapore youths aged 13 to 17 at SUSS and validated Community Empowerment and Relational Autonomy over deficit or charity models, while Tan and Lee at NUS showed the 5 Cs predict resilience across 460 Singapore youths.
 
-`[Click 3: Highlighted takeaway]` When youths build a real skill in something they care about, stepping up to lead in the community follows naturally.
+`[Click 2: Structured skill mentoring]` Across 48 mentoring studies, targeted skill mentoring yields over 2x the impact of general befriending, structured out-of-school activities build competence beyond unstructured hangouts, and cross-age peer mentoring with adult supervision reaches an effect size of 0.45.
 
-## Slide 4: 4thspace Adds an Equipment Pool to Singapore's Spaces (1:05 to 1:25, 20s)
+`[Click 3: Highlighted takeaway]` Personal skills, confidence, and strengths come first; youths do not need to volunteer.
 
-Singapore already has heartland third spaces, library makerspaces, estate-based mentoring groups, and volunteer portals.
+## Slide 4: 4thspace Plugs a Shared Gear & Mentor Layer into SG Hubs (1:15 to 1:40, 25s)
 
-`[Click 1: Bottom strip]` None of them pair a shared hobby equipment pool with a youth peer coaching path, so 4thspace plugs directly into these existing spaces to add both.
+Singapore already has strong youth infrastructure, so 4thspace plugs directly into it. 11 of 12 SG Youth Plan hubs are active reaching over 4,000 youths as at Nov 2026, with Nee Soon Central coming soon, though major heartlands like Jurong, Tampines, and Punggol remain uncovered, and Acting Minister David Neo noted S$500 Curiosity Credits felt too open without guidance. NLB MakeIT runs at only 4 regional libraries, closed Monday and Tuesday, built for solo tinkering. 3Pumpkins serves ages 7 to 14 in 2 estates, Impart and SHINE are caseworker-heavy, Youth GO! outreach workers need local spaces to refer into, and Youth Corps expects opt-in shifts.
 
-## Slide 5: Learn, Certify, Peer Coach (1:25 to 1:55, 30s)
+`[Click 1: Bottom strip]` 4thspace adds shared hobby kits, practical transport and meal support, and optional peer coaching inside these hubs.
 
-Here is how the loop works with Bob, a 17-year-old who likes drones.
+## Slide 5: Learn, Certify, Peer Coach (1:40 to 2:10, 30s)
 
-First, Bob walks into his local third space, gets a physical QR Crew Card, and starts using low-risk equipment on site, so each time he returns equipment clean and on time, his trust score goes up.
+Here is the concrete Learn, Certify, Peer Coach mechanism tailored to those 3 barriers.
 
-Second, once he builds enough trust, an adult volunteer mentor teaches him with indoor drones and certifies him after a hands-on safety check.
+First, warm handoffs from Youth GO! outreach workers and school counsellors bring hesitant youths into a neighbourhood hub with an offline QR Crew Card or Member Code and zero-cost shared kits stored on site, solving entry friction and cramped home storage.
 
-Third, once he is certified, Bob becomes a youth peer coach who helps run beginner sessions for 13 to 16 year olds while an adult mentor supervises, earning him hot meal credits and a chance to borrow or earn a starter kit.
+Second, $5 transport and $8 hot meal support remove immediate out-of-pocket strain while an adult mentor teaches hands-on skills and signs off safety certification.
 
-## Slide 6: Adult-Side Platform & Live Demo (1:55 to 3:30, 95s)
+Third, youths can stay focused on personal growth, or optionally step up as peer coaches guiding younger kids aged 10 to 14 under adult supervision, earning verified NYAA hours and starter kit eligibility.
 
-Everything runs in the coordinator's browser, so youths only need a physical QR card to join. Let us jump straight into the live demo.
+## Slide 6: Live Demo: Digital Removes Friction, Humans Build Belonging (2:10 to 3:35, 85s)
 
-`[Switch straight to live Next.js prototype for about 85 seconds]`
+`[15s framing]` Standalone youth apps lose over 80% of users by Day 10 and keep just 3.3% at 30 days across 93 apps, because gamification without belonging fails. 4thspace uses our web platform only to remove friction, backed by Youth GO! warm handoffs and 72-hour human follow-ups that raise completion odds 2.68x to 3.30x into real-world mentoring and peer coaching for ages 10 to 14.
 
-1. **QR Crew Card check-in:** Scan Bob's physical QR card on the webcam to log his visit, tag his hobbies, and see his trust tier.
-2. **Risk-gated lending & return check:** Check out equipment based on his trust tier, then snap a return photo so Gemini checks the parts list and flags any missing or damaged pieces before updating his score.
-3. **Skill sign-off & peer coach match:** The adult mentor marks Bob's safety checkoff complete and pairs him as a youth peer coach for Saturday's beginner session for 13 to 16 year olds.
+`[70s live demo on https://fourthspace.lovable.app; Pre-stage: Alex logged in on desktop, Partner staff logged in on phone]`
+
+1. Click A icon -> Profile & interests -> select Science & Technology + Coding & Robotics -> Save changes. ("Alex starts by picking interests he already cares about, like science and robotics.")
+2. Click Discover -> Stargazing Night Guide -> Join this activity -> Confirm my place -> QR code appears. ("He finds a nearby in-person session, books his spot in 2 clicks, and gets his QR pass.")
+3. Scan Alex's desktop QR with partner staff phone -> Check in -> Verify completion and issue rewards. ("At the session, partner staff scan his pass to check him in, then verify completion once he finishes.")
+4. Close modal -> click Rewards -> show updated vouchers. ("Back in Alex's wallet, his $5 transport and $8 meal support appear right away.")
 
 `[Switch back to Slidev and advance to Slide 7]`
 
-## Slide 7: Safety & Trust Tiers (3:30 to 3:50, 20s)
+## Slide 7: Safety, Child Protection & Trust Tiers (3:35 to 4:00, 25s)
 
-Safety and theft prevention come down to clear roles and simple rules.
+Safety and child protection sit inside verified Singapore governance rules.
 
-`[Click 1: Shared roles]` Adult mentors teach skills and supervise every junior workshop, youth peer coaches help guide younger kids, and youth learners sign the safety form and build trust through undamaged returns.
+`[Click 1: Child protection & governance]` Because MSF and MHA confirmed in May and Sep 2026 there are no statutory criminal checks for unregulated volunteers and SPF Certificates of Clearance are overseas-only, sessions run inside host hubs with MSF-screened SSA or CC staff present alongside NCSS VMT 3.0 tiered vetting: interviews, reference checks, 4-hour induction, Code of Conduct, and CYPA escalation.
 
-`[Click 2: 3 risk tiers]` Equipment unlocks across 3 risk tiers so high-risk items stay under safety rules and adult supervision.
+`[Click 2: 3 risk tiers & CAAS indoor rules]` Gear unlocks across 3 risk tiers, keeping high-risk indoor drones under 250g inside fully enclosed CC rooms with top and 4 sides, never open void decks, capped at 50 participants in non-competitive discovery matching PAYM workshops.
 
-## Slide 8: How 4thspace Pays for Itself (3:50 to 4:15, 25s)
+## Slide 8: How 4thspace Pays for Itself (4:00 to 4:25, 25s)
 
-For this to last, it has to pay for itself after launch grants. Community Clubs normally pay commercial vendors $60 to $120 an hour to run school-holiday workshops. Paying certified 4thspace youth peer coaches in meal credits or allowances cuts costs by more than half while helping youths.
+Ongoing sessions must pay for themselves beyond launch grants.
 
-`[Click 1: Rent-free spaces]` Rooms are rent-free inside the 12 SG Youth Plan hubs and 95 PA Youth Networks.
+`[Click 1: Rent-free hubs & 2026 seed grants]` Rooms are rent-free inside the 12 SG Youth Plan hubs and 95 PA Youth Networks, with seed kits backed by the $20M SG Youth Plan fund and $3,000 to $5,000 NYC Young ChangeMakers grants.
 
-`[Click 2: 2026 seed funding]` Seed grants come from National Youth Council.
+`[Click 2: 50%+ facilitation savings]` MOE, NAC-AMIS, and PA freelance trainers cost S$60 to $100 an hour, and institutional NAC-AEP workshops cost S$120 to $300, whereas S$15 to $25 peer coach credits cut host costs by over 50%.
 
-`[Click 3: Equipment & upkeep]` Ongoing equipment will come from poly and uni club equipment upgrades.
+`[Click 3: Hardware & IRAS 250% pipeline]` Equipment comes from poly and uni club upgrades plus ESG buybacks like DBS and Engineering Good, while corporate cash donations and CVS volunteer hours routed via an IPC qualify for IRAS's 250% tax deduction through 2029.
 
-## Slide 9: Closing (4:15 to 4:25, 10s)
+## Slide 9: Closing (4:25 to 4:35, 10s)
 
-4thspace is an extension of Singapore's third spaces that turns heartland youth interests into community leadership. Thank you.
+4thspace is an extension of Singapore's third spaces that turns lower-income heartland youth interests into skills, belonging, and optional community leadership. Thank you.
 
 ## FAQ Talking Points (For Q&A Only)
 
-### FAQ Slide 10: 12-Week Heartland Pilot & Targets
+### FAQ Slide 10: Target Sub-Group & Data Verification
 
-We pair 1 SG Youth Plan hub with 1 nearby PA Youth Network, starting with 20 youths, 5 equipment kits, and 4 rotating adult mentors. Coaching hours count toward NYAA Service Learning tracks of 20 to 60 hours, and we track 2 main targets: at least 60% of youths returning after 4 weeks, and 30% or more stepping up into youth peer coaches.
+We focus specifically on lower-income heartland youths aged 15 to 21 in ComLink+, 2-room public rental, and MOE FAS households, where 69% of secondary FAS students are in Normal streams, over 70% of ITE students receive bursaries, and 75% of working 15 to 17 year olds still school. All needs and PYD stats are grounded in peer-reviewed studies and official Singapore reports (MSF 2026, SUSS STSPMF 2025, NUS SSR 2025, NYC, NCSS, NVPC 2025, Ong et al. 2019), and any pilot intake surveys and Youth GO! referral records will be logged with consent for YIH organiser verification.
 
-### FAQ Slide 11: Key Risks & Funding FAQ
+### FAQ Slide 11: Digital-to-Real-World Bridge & Support Design
 
-Walking into a new space alone is the hardest step, so we work with MSF Youth GO! outreach workers and school counsellors to introduce hesitant youths on day 1. When a hub lacks a niche kit, nearby hubs swap equipment based on the hobby requests logged at check-in. For extra repairs or specialised kits, corporate cash sponsorships can be routed through an approved IPC partner, giving companies a 250% IRAS tax deduction through 2029.
+Standalone youth apps lose over 80% of users by Day 10 and keep 3.3% at 30 days because gamification alone fails without belonging. Our app only removes discovery friction, backed by Youth GO! and counsellor warm handoffs, 72-hour human follow-ups (2.68x to 3.30x completion odds), and an offline QR Crew Card or Member Code fallback for youths without smartphones or data. Grounded in SingStat Sep 2026 hawker benchmarks (S$3.81 to $4.61 meal plus S$1.45 drink), our S$8 meal and S$5 transport support offsets real participation costs rather than acting as cash bribery.
+
+### FAQ Slide 12: Child Protection, CAAS & Venue Rules
+
+Because MSF and MHA confirmed in 2026 there is no statutory screening for unregulated volunteers and SPF COC is overseas-only, MSF-screened SSA or CC staff remain physically present alongside NCSS VMT 3.0 vetting and CYPA 1800-777-0000 escalation. Under CAAS Air Navigation Reg 3A, indoor drones stay at or below 250g inside fully enclosed CC rooms (top and all 4 sides; open void decks do not qualify), capped at 50 pax for non-competitive discovery like PAYM workshops. Partnering directly with CCMC, PA Youth Networks, and SG Youth Plan hubs bypasses OnePA's 2-hour public booking cap and external-coaching ban.
+
+### FAQ Slide 13: 12-Week Pilot, NYAA & Funding Rails
+
+Our 12-week pilot pairs Yishun (The Chop Community) and Nee Soon Central (Circle plus PA Youth Network) with 20 youths, 5 modular kits, and 4 rotating adult mentors, logging NYAA hours (20, 40, and 60h) toward 6, 12, and 18-month award tracks. Support claims start on PayNow and scale via RedeemSG (~$0.0022 per $ disbursed). Critically, IRAS's 250% tax deduction through 31 Dec 2029 applies to IPC cash donations and the 250% Corporate Volunteer Scheme ($10/$20 hr), not donated hardware (excluded under s37(3) ITA 1947), so hardware relies on poly/uni upgrades and ESG buyback-for-cash partnerships like DBS and Engineering Good (4,400+ laptops and 448 buybacks raising S$96,800). Pilot targets: 60%+ 4-week return, 30%+ peer-coach conversion, under 5% equipment loss, and 50%+ session cost savings.
